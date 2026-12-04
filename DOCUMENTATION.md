@@ -6,7 +6,6 @@ You can see below the API reference of this module.
 Reads the files/directories and adds the stat information.
 
 #### Params
-
 - **string** `inputPath`: The directory path.
 
 #### Return
